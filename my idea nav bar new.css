@@ -1,0 +1,462 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+  margin: 0;
+  font-family: Poppins, "Poppins Black", "Poppins ExtraLight", "Poppins Light", "Poppins Medium", "Poppins SemiBold", "Poppins Thin";
+  background-color: #fff;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+  padding-top: 60px;
+}
+.logo img {
+  height: 120px;
+  width: 200px;
+}
+.title-container {
+  text-align: center;
+}
+.title-container h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #1C3F05;
+  text-shadow: 3px 3px 6px rgba(28, 63, 5, 0.3);
+  margin: 0;
+}
+.title-container .line {
+  width: 100%;
+  height: 2px;
+  background-color: #000;
+  margin: 10px 0;
+}
+.title-container p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #000000;
+}
+.social-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.social-icons {
+  text-decoration: none;
+  font-size: 40px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.social-icons:hover {
+  transform: scale(1.2);
+}
+.navbar {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.nav-link {
+  color: #4D4C4C;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s, text-decoration 0.3s;
+}
+.nav-link:hover {
+  color: #0c5a19;
+  text-decoration: underline;
+}
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #f4f4f4;
+}
+.navbar-brand:hover {
+  color: #0c5a19;
+}
+section {
+  padding: 20px;
+}
+.gif-container {
+  width: 100%;
+  height: 20vh;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+.gif-container img {
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+.about {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.about h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0c5a19;
+  margin-bottom: 20px;
+  position: relative;
+}
+.about h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #0c5a19;
+  margin: 10px auto;
+}
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.about-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.about-text {
+  max-width: 600px;
+}
+.about-text .mission, .about-text .goals {
+  background-color: #d9f0dd;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+.about-text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0c5a19;
+  margin-bottom: 10px;
+}
+.about-text p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+.portfolio {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.portfolio h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0c5a19;
+  margin-bottom: 20px;
+  position: relative;
+}
+.portfolio h3:after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #0c5a19;
+  margin: 10px auto;
+}
+.social-icons1 {
+  display: inline-block;
+  font-size: 18px;
+  color: #0c5a19;
+  padding: 16px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.social-icons1:hover {
+  font-size: 22px;
+  color: #0e532f;
+  transform: scale(1.2);
+}
+.carousel-item img {
+  height: 70vh;
+  object-fit: cover;
+}
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 5px;
+}
+.video-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 20px 0;
+}
+.video-container video {
+  width: 90%;
+  height: auto;
+  border-radius: 10px;
+}
+.video-portfolio {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.video-portfolio h4 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0c5a19;
+  margin-bottom: 20px;
+  position: relative;
+}
+.video-portfolio h4:after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #0c5a19;
+  margin: 10px auto;
+}
+.contact {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.contact h5 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0c5a19;
+  margin-bottom: 20px;
+  position: relative;
+}
+.contact h5:after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #0c5a19;
+  margin: 10px auto;
+}
+.social-icons2 .fa-linkedin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 15px;
+  margin-top: 10px;
+  text-decoration: none;
+  font-size: 50px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.social-icons2 i:hover {
+  transform: scale(1.2);
+}
+.cv-link .fa-file-lines {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  margin-top: 10px;
+  text-decoration: none;
+  font-size: 50px;
+  transition: transform 0.3s ease, color 0.3s ease;
+  font-weight: bold;
+}
+.cv-link {
+  align-items: center;
+  display: flex;
+  font-size: 22px;
+  font-weight: 600;
+  color: #0c5a19;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.cv-link:hover {
+  transform: scale(1.2);
+}
+.cv-link i {
+  font-size: 50px;
+  margin-right: 10px;
+}
+.cv-link i {
+  transform: scale(1.2);
+}
+.cv-link .fa-file-lines:hover {
+  transform: scale(1.2);
+}
+p1 {
+  margin-left: 50px;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 1s ease-out forwards;
+}
+.delay-1 {
+  animation-delay: 0.5s;
+}
+.delay-2 {
+  animation-delay: 1s;
+}
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+.contact-info {
+  font-size: 18px;
+  color: #333;
+}
+.contact-info p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  margin: 10px 0;
+}
+.contact-info i {
+  color: #0c5a19;
+  font-size: 20px;
+}
+.whatsapp-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #25D366;
+  color: white;
+  font-size: 18px;
+  padding: 12px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+  margin-top: 15px;
+  width: fit-content;
+}
+.whatsapp-button i {
+  margin-right: 8px;
+  font-size: 22px;
+}
+.whatsapp-button:hover, .whatsapp-button:focus {
+  background-color: #1EBE55;
+  transform: scale(1.05);
+}
+.contact-form {
+  max-width: 400px;
+  width: 100%;
+}
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.contact-form button {
+  background-color: #0c5a19;
+  color: white;
+  font-size: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.contact-form button:hover, .contact-form button:focus {
+  background-color: #094812;
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    padding-top: 65px;
+  }
+  .logo img {
+    height: 80px;
+    width: auto;
+  }
+  .title-container h1 {
+    font-size: 24px;
+  }
+  .title-container p {
+    font-size: 14px;
+  }
+  .social-icons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+  }
+  .social-icons i {
+    font-size: 30px;
+  }
+  .about h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0c5a19;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  .contact h5 {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .portfolio h3 {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .video-portfolio h4 {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .about-text h3 {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .about-text p {
+    font-size: 14px;
+  }
+  .whatsapp-button {
+    font-size: 14px;
+  }
+  .contact-form button {
+    font-size: 14px;
+  }
+  .contact-form input, .contact-form textarea {
+    font-size: 12px;
+  }
+  .contact-info p {
+    font-size: 14px;
+  }
+  .social-icons2 .fa-linkedin {
+    font-size: 30px;
+  }
+  .cv-link .fa-file-lines {
+    font-size: 14px;
+  }
+}
